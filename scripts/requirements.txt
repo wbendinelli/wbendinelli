@@ -1,1 +1,3 @@
 scholarly>=1.7
+# scholarly 1.7 importa bibtexparser.bibdatabase, que a 2.x removeu
+bibtexparser<2

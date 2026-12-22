@@ -22,6 +22,20 @@ Cada número vive entre marcadores HTML, invisíveis no README renderizado:
 
 O script só troca os dígitos entre marcadores. Não reescreve prosa.
 
+### Instalar
+
+```bash
+/opt/homebrew/bin/python3.14 -m venv scripts/.venv
+scripts/.venv/bin/python -m pip install -r scripts/requirements.txt
+```
+
+Use o Python do Homebrew. Com o do Xcode (`/usr/bin/python3`), o macOS nega ao
+launchd o acesso a `~/Documents` e o job morre com `Operation not permitted`,
+mesmo que o script rode bem no terminal.
+
+O plist aponta para `~/Documents/wbendinelli`. Se o clone sair desse caminho, o
+job para sem avisar: `launchctl print` mostra `last exit code = 78`.
+
 ### Uso
 
 ```bash
